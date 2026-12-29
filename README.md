@@ -19,7 +19,7 @@ I am a psychologist from Universidad Nacional de Colombia. I completed my degree
 
 I apply statistics and data to human behavior in organizations and markets, with a focus on **People Analytics** and **Consumer Insights**. I build indicators and dashboards, run multivariate analyses, automate processes and use AI for qualitative analysis, with Python, R, SQL and Power BI.
 
-Before and during my studies I spent fourteen years in the operation of a high-volume business, the last five coordinating its administration and operations. That is where I learned to read data with the business in mind.
+I also spent more than five years coordinating the administration and operations of a high-volume business: payroll, hiring, purchasing, inventory, cash flow and invoicing. That is where I learned to read data with the business in mind.
 
 **Open to:** People Analytics, Data and BI Analyst, HR Analyst and research roles, in Colombia or abroad.
 
@@ -41,7 +41,7 @@ Before and during my studies I spent fourteen years in the operation of a high-v
 - Built a web system that automates an instrument measuring organizational culture, climate and leadership, from data capture to the final report.
 - Processed the responses of more than 50 people across several organizations with descriptive statistics, further statistical calculations and NLP, and presented the findings to the faculty supervisor.
 - Used NLP and AI to standardize the coding of open-ended answers and reduce analyst bias. Report preparation went from months to hours.
-- Now evolving into **CICCLO**, a web application that adds psychometric validation of the instrument (reliability, factor structure and norms).
+- Now evolving into **CICCLO**, a web application with more than 20 indicators that generates diagnostic reports and adds psychometric validation of the instrument (reliability, factor structure and norms).
 
 ### Teacher Absenteeism: Multivariate Analysis
 *Science Researcher, Universidad Nacional de Colombia, 2022* · `Python` `MCA`
@@ -101,7 +101,7 @@ Before and during my studies I spent fourteen years in the operation of a high-v
 
 **Methods:** descriptive, inferential, probabilistic and multivariate statistics · Multiple Correspondence Analysis · instrument design and validation · surveys, focus groups and structured interviews · experimental research · KPIs and data storytelling · NLP and AI for text analysis
 
-**People and HR:** climate, culture and leadership diagnosis · competency and performance assessment · personnel selection (job profiling, competency-based interviews, psychometric testing) · payroll and social security
+**People and HR:** climate, culture and leadership diagnosis · competency and performance assessment · personnel selection (job profiling, competency-based interviews, psychometric testing) · payroll, social security, compensation and personnel administration
 
 ## Experience
 
@@ -109,11 +109,13 @@ Before and during my studies I spent fourteen years in the operation of a high-v
 
 - Coordinated a team of up to 5 people and the operation of a business with sales above COP 150 million per month, tracked in Excel.
 - Managed cash flow, card payments and electronic invoicing in Siigo, reconciling income and records with the external accountant.
-- Processed payroll and social security payments in compliance with labor regulations.
-- Controlled inventory and warehouse logistics, keeping losses to a minimum, and managed purchasing with more than 50 suppliers.
+- Processed payroll for 5 people in Siigo for five years and paid social security through Aportes en Línea, in compliance with labor regulations.
+- Led personnel selection: defined job profiles, posted openings, reviewed resumes and ran competency-based interviews.
+- Managed hires, exits, promotions and transfers, processed contracts and social security enrollments, scheduled shifts and tracked staff hours.
+- Controlled inventory and warehouse logistics, keeping losses to a minimum, and managed purchasing with more than 50 suppliers, negotiating prices and terms.
 - Served hundreds of customers a day, from 8:00 a.m. to 10:00 p.m., 365 days a year.
 
-**Operations Assistant** · Mercaocentro Guachetá · 2012 to 2021
+**Operations Assistant** · Mercaocentro Guachetá · 2020 to 2021
 
 - Cashier, customer service, warehouse and inventory, purchasing and sales.
 
